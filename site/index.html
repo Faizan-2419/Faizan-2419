@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Faizanur Rahman · AI Engineering Lab</title>
+  <meta name="description" content="Interactive 3D portfolio of Faizanur Rahman: AI/ML, generative AI, computer vision and data analytics projects, with live GitHub data." />
+  <meta name="theme-color" content="#0c0a24" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230c0a24'/%3E%3Cpath d='M50 14 82 32v36L50 86 18 68V32z' fill='%23ff4d8d'/%3E%3Cpath d='M50 14 82 32 50 50 18 32z' fill='%23ffb347'/%3E%3C/svg%3E" />
+</head>
+<body>
+  <a class="skip" href="#projects">Skip to projects</a>
+  <header class="nav">
+    <a class="brand" href="#top">FR</a>
+    <nav aria-label="Sections">
+      <a href="#city">Contributions</a><a href="#projects">Projects</a><a href="#stack">Stack</a><a href="#repos">Repositories</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" id="hero">
+      <div class="stage hero-stage" id="stage-hero" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <p class="mono kicker">~/faizan $ ./intelligence --live</p>
+        <h1 class="name3d" id="name3d" aria-label="Faizanur Rahman">
+          <span class="ext" aria-hidden="true">Faizanur<br />Rahman</span>
+          <span class="face" aria-hidden="true">Faizanur<br />Rahman</span>
+        </h1>
+        <p class="role">AI / ML Engineer · Generative AI · Computer Vision · Data Analytics</p>
+        <p class="sub">B.Tech CSE · Vivekananda Global University, Jaipur. I train models, wrap them in APIs, and ship them live.</p>
+        <div class="live" id="live"></div>
+        <p class="hint mono">drag the sphere · it is a real 3D scene</p>
+      </div>
+    </section>
+
+    <section id="city" class="block">
+      <div class="head"><p class="mono tag">live data</p><h2>Contribution city</h2>
+        <p class="lead">Every tower is one real day from my public GitHub calendar. Drag to rotate, hover a tower for the date and count.</p></div>
+      <div class="split">
+        <div class="stage city-stage" id="stage-city" role="img" aria-label="3D city of GitHub contributions"><div class="tip" id="tip" hidden></div></div>
+        <aside class="facts" id="facts"></aside>
+      </div>
+    </section>
+
+    <section id="projects" class="block">
+      <div class="head"><p class="mono tag">projects</p><h2>Project constellation</h2>
+        <p class="lead">Lines connect projects that share technology. Click a node, or pick a project from the list.</p></div>
+      <div class="split rev">
+        <div class="stage cons-stage" id="stage-cons" role="img" aria-label="3D constellation of projects"></div>
+        <article class="panel" id="panel" aria-live="polite"></article>
+      </div>
+      <div class="tabs" id="tabs" role="tablist" aria-label="Projects"></div>
+    </section>
+
+    <section id="stack" class="block">
+      <div class="head"><p class="mono tag">toolbox</p><h2>Tech stack</h2>
+        <p class="lead">Filled chips are used in projects. Dashed chips are learned and not yet used in a project.</p></div>
+      <div class="skills" id="skills"></div>
+    </section>
+
+    <section id="repos" class="block">
+      <div class="head"><p class="mono tag">github</p><h2>Public repositories</h2>
+        <p class="lead" id="repo-lead"></p></div>
+      <div class="langbar" id="langbar" role="img" aria-label="Language mix"></div>
+      <div class="repos" id="repos-grid"></div>
+    </section>
+
+    <section id="contact" class="block contact">
+      <h2>Let’s build something useful</h2>
+      <p class="lead">Open to internships, entry-level roles and collaboration in AI/ML, generative AI, data analytics and Python backend work.</p>
+      <div class="actions">
+        <a class="btn btn-hot" href="mailto:Faizan009765@gmail.com">Faizan009765@gmail.com</a>
+        <a class="btn" href="https://www.linkedin.com/in/faizanur-rahman" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/Faizan-2419" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://huggingface.co/Faizan-2419" target="_blank" rel="noopener">Hugging Face</a>
+      </div>
+      <p class="mono fine" id="stamp"></p>
+    </section>
+  </main>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
