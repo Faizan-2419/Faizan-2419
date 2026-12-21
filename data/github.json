@@ -1,8 +1,14 @@
 {
- "generated_at": "2026-12-21T05:28:34+00:00",
+ "generated_at": "2026-12-21T05:51:02+00:00",
  "user": {
   "login": "Faizan-2419",
-  "public_repos": 12
+  "name": "Faizanur Rahman",
+  "bio": "B.Tech CSE | Artificial Intelligence & Machine Learning | Data Science Projects | Python | C++",
+  "public_repos": 12,
+  "followers": 0,
+  "following": 0,
+  "created_at": "2026-01-19T07:05:09Z",
+  "html_url": "https://github.com/Faizan-2419"
  },
  "repos": [
   {
@@ -13,7 +19,7 @@
    "forks": 0,
    "fork": false,
    "url": "https://github.com/Faizan-2419/Faizan-2419",
-   "updated": "2026-12-20T15:51:11Z",
+   "updated": "2026-12-20T14:24:42Z",
    "topics": []
   },
   {
@@ -24,7 +30,7 @@
    "forks": 0,
    "fork": false,
    "url": "https://github.com/Faizan-2419/deep-learning-projects",
-   "updated": "2026-12-16T09:32:52Z",
+   "updated": "2026-10-31T04:38:12Z",
    "topics": []
   },
   {
@@ -35,7 +41,7 @@
    "forks": 0,
    "fork": false,
    "url": "https://github.com/Faizan-2419/changi-forecast-prediction",
-   "updated": "2026-10-30T16:42:10Z",
+   "updated": "2026-10-30T16:42:14Z",
    "topics": []
   },
   {
@@ -46,7 +52,7 @@
    "forks": 0,
    "fork": false,
    "url": "https://github.com/Faizan-2419/IPL-Performance-Intelligence",
-   "updated": "2026-10-29T17:08:10Z",
+   "updated": "2026-10-29T17:08:13Z",
    "topics": []
   },
   {
@@ -57,7 +63,7 @@
    "forks": 0,
    "fork": false,
    "url": "https://github.com/Faizan-2419/AI_GYM_COACH",
-   "updated": "2026-10-15T12:33:29Z",
+   "updated": "2026-10-15T12:33:35Z",
    "topics": []
   },
   {
@@ -68,7 +74,7 @@
    "forks": 0,
    "fork": false,
    "url": "https://github.com/Faizan-2419/snapclass-project",
-   "updated": "2026-10-15T11:57:11Z",
+   "updated": "2026-10-15T11:57:16Z",
    "topics": []
   },
   {
@@ -79,7 +85,7 @@
    "forks": 0,
    "fork": false,
    "url": "https://github.com/Faizan-2419/sc-landing-page",
-   "updated": "2026-09-07T09:12:25Z",
+   "updated": "2026-09-07T09:12:40Z",
    "topics": []
   },
   {
@@ -101,7 +107,7 @@
    "forks": 0,
    "fork": false,
    "url": "https://github.com/Faizan-2419/smartcart-customer-segmentation",
-   "updated": "2026-04-10T11:20:43Z",
+   "updated": "2026-04-10T11:20:48Z",
    "topics": []
   },
   {
@@ -112,7 +118,7 @@
    "forks": 0,
    "fork": false,
    "url": "https://github.com/Faizan-2419/food_ordering_system_sql",
-   "updated": "2026-04-08T12:05:46Z",
+   "updated": "2026-04-08T12:05:50Z",
    "topics": []
   },
   {
@@ -123,7 +129,7 @@
    "forks": 0,
    "fork": false,
    "url": "https://github.com/Faizan-2419/IPL-Data-Analytics",
-   "updated": "2026-04-05T11:20:24Z",
+   "updated": "2026-04-05T11:20:29Z",
    "topics": []
   },
   {
@@ -134,35 +140,113 @@
    "forks": 0,
    "fork": false,
    "url": "https://github.com/Faizan-2419/Python-Projects",
-   "updated": "2026-04-05T08:34:53Z",
+   "updated": "2026-04-05T08:34:57Z",
    "topics": []
   }
  ],
- "languages_basis": "repositories",
+ "languages_basis": "bytes",
  "languages": [
   {
    "name": "Python",
-   "value": 5,
-   "share": 50.0,
+   "value": 121350825,
+   "share": 90.5,
    "color": "#3572A5"
   },
   {
+   "name": "C++",
+   "value": 5750861,
+   "share": 4.3,
+   "color": "#f34b7d"
+  },
+  {
+   "name": "Cython",
+   "value": 4522300,
+   "share": 3.4,
+   "color": "#8b8bb0"
+  },
+  {
+   "name": "C",
+   "value": 1047044,
+   "share": 0.8,
+   "color": "#555555"
+  },
+  {
    "name": "Jupyter Notebook",
-   "value": 3,
-   "share": 30.0,
+   "value": 1006877,
+   "share": 0.8,
    "color": "#DA5B0B"
   },
   {
+   "name": "CSS",
+   "value": 113916,
+   "share": 0.1,
+   "color": "#563d7c"
+  },
+  {
    "name": "HTML",
-   "value": 1,
-   "share": 10.0,
+   "value": 99568,
+   "share": 0.1,
    "color": "#e34c26"
   },
   {
-   "name": "CSS",
-   "value": 1,
-   "share": 10.0,
-   "color": "#563d7c"
+   "name": "PowerShell",
+   "value": 51394,
+   "share": 0.0,
+   "color": "#8b8bb0"
+  },
+  {
+   "name": "JavaScript",
+   "value": 42354,
+   "share": 0.0,
+   "color": "#f1e05a"
+  },
+  {
+   "name": "Fortran",
+   "value": 39766,
+   "share": 0.0,
+   "color": "#8b8bb0"
+  },
+  {
+   "name": "Meson",
+   "value": 37583,
+   "share": 0.0,
+   "color": "#8b8bb0"
+  },
+  {
+   "name": "Roff",
+   "value": 10069,
+   "share": 0.0,
+   "color": "#8b8bb0"
+  },
+  {
+   "name": "Go Template",
+   "value": 9071,
+   "share": 0.0,
+   "color": "#8b8bb0"
+  },
+  {
+   "name": "Batchfile",
+   "value": 2713,
+   "share": 0.0,
+   "color": "#8b8bb0"
+  },
+  {
+   "name": "CMake",
+   "value": 2582,
+   "share": 0.0,
+   "color": "#8b8bb0"
+  },
+  {
+   "name": "Jinja",
+   "value": 1931,
+   "share": 0.0,
+   "color": "#8b8bb0"
+  },
+  {
+   "name": "Smarty",
+   "value": 127,
+   "share": 0.0,
+   "color": "#8b8bb0"
   }
  ],
  "contributions": {
@@ -2726,17 +2810,17 @@
    },
    {
     "date": "2026-12-21",
-    "level": 0,
-    "count": 0,
+    "level": 1,
+    "count": 1,
     "weekday": 1,
     "week": 52
    }
   ],
   "stats": {
-   "total": 129,
-   "active_days": 25,
+   "total": 130,
+   "active_days": 26,
    "longest_streak": 3,
-   "current_streak": 1,
+   "current_streak": 2,
    "best_day": {
     "date": "2026-04-05",
     "count": 41
@@ -2754,7 +2838,7 @@
     "2026-09": 3,
     "2026-10": 12,
     "2026-11": 2,
-    "2026-12": 10
+    "2026-12": 11
    }
   }
  }
